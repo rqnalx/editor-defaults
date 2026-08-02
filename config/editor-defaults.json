@@ -30,5 +30,9 @@
       "indent_style": "tab",
       "indent_size": "tab"
     }
+  },
+  "checks": {
+    "require_final_newline": true,
+    "allow_markdown_trailing_spaces": true
   }
 }
